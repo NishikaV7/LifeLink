@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "913372152111",
+    "project_id": "miniproject-17ee4",
+    "storage_bucket": "miniproject-17ee4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:913372152111:android:a9ae1c4c927f5dc95021da",
+        "android_client_info": {
+          "package_name": "com.example.lifelink"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyADtHKG7ecvMzNw-yesnUwpvEfUaMicA40"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
